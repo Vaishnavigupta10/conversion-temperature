@@ -13,16 +13,24 @@
         <form id="tempForm">
             <label for="temperature">Degrees:</label>
             <input type="number" id="temperature" placeholder="Enter temperature" required>
-
-            <label for="scale">Type:</label>
-            <select id="scale">
-                <option value="fahrenheit">Fahrenheit</option>
+        
+            <label for="inputScale">From:</label>
+            <select id="inputScale">
                 <option value="celsius">Celsius</option>
+                <option value="fahrenheit">Fahrenheit</option>
                 <option value="kelvin">Kelvin</option>
             </select>
-
+        
+            <label for="outputScale">To:</label>
+            <select id="outputScale">
+                <option value="celsius">Celsius</option>
+                <option value="fahrenheit">Fahrenheit</option>
+                <option value="kelvin">Kelvin</option>
+            </select>
+        
             <button type="submit" class="convert-btn">Convert</button>
         </form>
+        
 
         <div id="result">
             <h2>Result: <span id="convertedValue"></span></h2>
